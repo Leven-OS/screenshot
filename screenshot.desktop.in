@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Screenshot
+Name[cs]=Snímek obrazovky
+Comment=Take a picture of the screen and mark it up
+Comment[cs]=Vyfotí obrazovku a dovolí do snímku kreslit
+Keywords=screenshot;capture;snip;print screen;
+Keywords[cs]=snímek;výřez;vyfotit obrazovku;
+Icon=applets-screenshooter
+Exec=@SCREENSHOT_PROGRAM@
+Categories=Qt;Utility;
+X-KDE-DBUS-Restricted-Interfaces=org.kde.KWin.ScreenShot2
+StartupNotify=false
