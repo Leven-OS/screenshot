@@ -28,7 +28,7 @@ AppWindow {
         { tint: Tokens.palettes.mint.dark.is_on, name: qsTr("Green") },
         { tint: Tokens.palettes.blue.dark.is_on, name: qsTr("Blue") },
         { tint: Tokens.palettes.mint.dark.shadow, name: qsTr("Black") },
-        { tint: Tokens.onFill, name: qsTr("White") }
+        { tint: Tokens.fillText, name: qsTr("White") }
     ]
     property int tool: 3
     // The highlighter keeps its own color, other tools share one

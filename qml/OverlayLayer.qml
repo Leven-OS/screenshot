@@ -30,7 +30,7 @@ Window {
         Rectangle { y: overlayLayer.vd; width: parent.width; height: parent.height - y; color: overlayLayer.shadow }
         Rectangle { y: overlayLayer.vt; width: overlayLayer.vl; height: overlayLayer.vd - y; color: overlayLayer.shadow }
         Rectangle { x: overlayLayer.vp; y: overlayLayer.vt; width: parent.width - x; height: overlayLayer.vd - y; color: overlayLayer.shadow }
-        Rectangle { x: overlayLayer.vl - 1; y: overlayLayer.vt - 1; width: overlayLayer.vp - x + 1; height: overlayLayer.vd - y + 1; color: "transparent"; border { width: 1; color: Tokens.onFill } }
+        Rectangle { x: overlayLayer.vl - 1; y: overlayLayer.vt - 1; width: overlayLayer.vp - x + 1; height: overlayLayer.vd - y + 1; color: "transparent"; border { width: 1; color: Tokens.fillText } }
     }
 
     MouseArea {
