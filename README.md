@@ -2,6 +2,8 @@
 
 Takes and annotates screenshots. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 - Region, window or full screen (`--cutout`, `--window`, `--whole`)
 - Crop, pen, highlighter, arrow, rectangle, blur
@@ -18,6 +20,15 @@ Translations are in `translations/` folders; texts in code are English.
 
 ## Depends on
 [design](https://github.com/Leven-OS/design) (elements and colours), [platform](https://github.com/Leven-OS/platform) (build recipes).
+
+## Install
+Ubuntu 26.04. Download `leven-screenshot` from [Releases](https://github.com/Leven-OS/screenshot/releases) and `leven-design` from [design](https://github.com/Leven-OS/design/releases), then:
+
+```bash
+sudo apt install ./leven-design_*.deb ./leven-screenshot_*.deb
+```
+
+Flatpak: no: it needs direct access to the window manager.
 
 ## Build and test
 Ubuntu 26.04 with Qt 6 and KF6.
