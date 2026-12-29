@@ -2,6 +2,8 @@
 
 Takes and annotates screenshots. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 - Region, window or full screen (`--cutout`, `--window`, `--whole`)
 - Crop, pen, highlighter, arrow, rectangle, blur
